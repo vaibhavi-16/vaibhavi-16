@@ -26,7 +26,7 @@
 
 # 🚀 About Me
 
-I'm a **Senior Application Developer** with **4 Years 8 Months** of experience designing, developing, and scaling enterprise-grade applications.
+I'm a **Senior Application Developer** with **5 Years** of experience designing, developing, and scaling enterprise-grade applications.
 
 Currently working at **Landmark Group – CSI**, where I build backend systems powering pricing intelligence and business analytics platforms.
 
