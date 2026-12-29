@@ -38,12 +38,6 @@ Currently working at **Landmark Group – CSI**, where I build backend systems p
 
 🌐 See my work live: **[portfolio-3d-live.vercel.app](https://portfolio-3d-live.vercel.app/)**
 
-<a href="https://portfolio-3d-live.vercel.app/">
-<img src="https://raw.githubusercontent.com/vaibhavi-16/portfolio16/main/assets/preview.png" width="700" alt="Vaibhavi Kumari's live 3D portfolio"/>
-</a>
-
----
-
 # 🌟 Spotlight: AgentDesk
 
 <div align="center">
